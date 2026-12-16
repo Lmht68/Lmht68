@@ -15,7 +15,7 @@
 
 <p align="center">
   <div aria-hidden="true" href="https://go-skill-icons.vercel.app">
-      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,typescript,bash,powershell,opencv,pytorch,qt,flask,fastapi,nodejs,react,tailwind,jest,selenium,sqlite,postgres,mongodb,aws,gcp,cmake,docker,githubactions,git,linux,arduino,raspberrypi&perline=10"
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,typescript,bash,powershell,opencv,pytorch,qt,flask,fastapi,nodejs,react,tailwind,jest,selenium,sqlite,postgres,mongodb,aws,gcp,cmake,docker,githubactions,git,linux,arduino,raspberrypi&perline=15"
           alt="Programming languages and technologies: Python, C, C++, Java, JavaScript, Bash, PowerShell, OpenCV, PyTorch, Qt, Flask, FastAPI, Node.js, React, Tailwind CSS, Jest, Selenium, SQLite, PostgreSQL, MongoDB, AWS, GCP, CMake, Docker, GitHub Actions, Git, Linux, Arduino, Raspberry Pi"
       />
   </div>
